@@ -1,0 +1,64 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://xamarin.com/schemas/2014/forms"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="zad4_Shitov.Views.ResultPage"
+             Title="Результат расчёта">
+
+	<StackLayout Padding="20" Spacing="15">
+
+		<Label Text="📊 Детали расчёта"
+               FontSize="24"
+               FontAttributes="Bold"
+               HorizontalOptions="Center"
+               Margin="0,0,0,20"/>
+
+		<!-- Информация о кредите -->
+		<Label Text="Информация о кредите"
+               FontSize="16"
+               FontAttributes="Bold"
+               TextColor="#2980b9"/>
+
+		<Label x:Name="AmountLabel" Text="" FontSize="14"/>
+		<Label x:Name="TermLabel" Text="" FontSize="14"/>
+		<Label x:Name="RateLabel" Text="" FontSize="14"/>
+		<Label x:Name="PaymentTypeLabel" Text="" FontSize="14"/>
+
+		<!-- Результаты -->
+		<Label Text="Результаты"
+               FontSize="16"
+               FontAttributes="Bold"
+               TextColor="#2980b9"
+               Margin="0,10,0,0"/>
+
+		<Label x:Name="MonthlyPaymentLabel"
+               Text=""
+               FontSize="20"
+               FontAttributes="Bold"
+               TextColor="#27ae60"/>
+
+		<Label x:Name="TotalPaymentLabel" Text="" FontSize="14"/>
+		<Label x:Name="OverpaymentLabel" Text="" FontSize="14"/>
+
+		<!-- Комментарий -->
+		<Label Text="О виде платежа"
+               FontSize="16"
+               FontAttributes="Bold"
+               TextColor="#2980b9"
+               Margin="0,10,0,0"/>
+
+		<Label x:Name="CommentLabel"
+               Text=""
+               FontSize="14"
+               TextColor="#7f8c8d"
+               FontAttributes="Italic"/>
+
+		<!-- Кнопка назад -->
+		<Button Text="← Вернуться к калькулятору"
+                Clicked="OnBackClicked"
+                BackgroundColor="#3498db"
+                TextColor="White"
+                CornerRadius="10"
+                Margin="0,20,0,0"/>
+
+	</StackLayout>
+</ContentPage>
